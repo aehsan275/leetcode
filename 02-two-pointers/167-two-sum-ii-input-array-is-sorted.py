@@ -1,0 +1,11 @@
+class Solution:
+    def twoSum(self, numbers: list[int], target: int) -> list[int]:
+        front = 0
+        back = len(numbers) - 1
+        while front < back:
+            if numbers[front] + numbers[back] == target:
+                return [front + 1, back + 1]
+            if numbers[front] + numbers[back] < target:
+                front += 1
+            else:
+                back -= 1
