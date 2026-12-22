@@ -1,6 +1,6 @@
 Neetcode 150
 
-- **Solved**: 9 / 150
-- **Easy**: 3
+- **Solved**: 10 / 150
+- **Easy**: 4
 - **Medium**: 6
 - **Hard**: 0
