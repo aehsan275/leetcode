@@ -1,4 +1,4 @@
-# LeetCode (NeetCode 150)
+Neetcode 150
 
 - **Solved**: 9 / 150
 - **Easy**: 3
